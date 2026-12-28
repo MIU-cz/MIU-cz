@@ -29,13 +29,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/01_profik-task.jpg" width="100%" alt="PROFIK-TASK" /><br><br>
+      <a href="https://mampodpalcem.miuhub.pro/landing/"><img src="./images/projects/01_profik-task.jpg" width="100%" alt="PROFIK-TASK" /></a><br><br>
       <strong>01. PROFIK-TASK</strong> &nbsp;<code>ConTech SaaS MVP</code><br>
       Construction site &amp; critical-path control system built for Czech ČSN &amp; ČKAIT inspection workflows.<br>
       <sub><code>Laravel 13</code> <code>React 18</code> <code>TypeScript</code> <code>MySQL 8</code> • <a href="https://mampodpalcem.miuhub.pro/landing/">mampodpalcem.miuhub.pro</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/02_profik-tools.jpg" width="100%" alt="PROFIK-TOOLS" /><br><br>
+      <a href="https://profik-tools.miuhub.pro/"><img src="./images/projects/02_profik-tools.jpg" width="100%" alt="PROFIK-TOOLS" /></a><br><br>
       <strong>02. PROFIK-TOOLS</strong> &nbsp;<code>MarTech LeadGen MVP</code><br>
       Garage Brutalism lead generation, 5-step intake wizard &amp; AI telemetry CRM for Czech tradespeople.<br>
       <sub><code>Laravel 11</code> <code>Livewire 3</code> <code>Tailwind</code> <code>AI Logs</code> • <a href="https://profik-tools.miuhub.pro/">profik-tools.miuhub.pro</a></sub>
@@ -43,13 +43,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/03_vagonka-erp.jpg" width="100%" alt="Vagonka ERP" /><br><br>
+      <a href="https://vagonka.miuhub.pro/"><img src="./images/projects/03_vagonka-erp.jpg" width="100%" alt="Vagonka ERP" /></a><br><br>
       <strong>03. Vagonka ERP</strong> &nbsp;<code>Industrial ERP MVP</code><br>
       Browser-native shop-floor labor tracking &amp; shift-handover audit stopping hidden rework and payroll leakage.<br>
       <sub><code>Laravel</code> <code>Livewire</code> <code>Blade UI</code> <code>MySQL</code> • <a href="https://vagonka.miuhub.pro/">vagonka.miuhub.pro</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/04_vagonka-survivor.jpg" width="100%" alt="VAGONKA Survivor" /><br><br>
+      <a href="https://vagonka-game-psi.vercel.app/"><img src="./images/projects/04_vagonka-survivor.jpg" width="100%" alt="VAGONKA Survivor" /></a><br><br>
       <strong>04. VAGONKA Survivor</strong> &nbsp;<code>Gamified B2B Web App</code><br>
       Playable industrial arcade survival game with custom railcar sprites and cinematic AI promo hook.<br>
       <sub><code>React 18</code> <code>Vite</code> <code>Tailwind</code> <code>AI Video</code> • <a href="https://vagonka-game-psi.vercel.app/">vagonka-game-psi.vercel.app</a></sub>
@@ -57,13 +57,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/05_miu-ai-reels-studio.jpg" width="100%" alt="MIU AI Reels Studio" /><br><br>
+      <a href="https://www.facebook.com/miu.bizdev"><img src="./images/projects/05_miu-ai-reels-studio.jpg" width="100%" alt="MIU AI Reels Studio" /></a><br><br>
       <strong>05. MIU AI Reels Studio</strong> &nbsp;<code>Live Creative Tech</code><br>
       Programmatic 2.5D parallax &amp; 174 BPM Street Fighter video pipeline powering <code>@miu_cz</code> and <code>@miu_stavba</code>.<br>
-      <sub><code>Remotion</code> <code>Python OpenCV</code> <code>Krita/Inkscape MCP</code> <code>FFmpeg</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Remotion</code> <code>Python OpenCV</code> <code>Krita/Inkscape MCP</code> <code>FFmpeg</code> • <a href="https://www.facebook.com/miu.bizdev">facebook.com/miu.bizdev</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/06_horeca-growth-hub.jpg" width="100%" alt="HoReCa Growth Hub" /><br><br>
+      <a href="https://horeca.miuhub.pro/"><img src="./images/projects/06_horeca-growth-hub.jpg" width="100%" alt="HoReCa Growth Hub" /></a><br><br>
       <strong>06. HoReCa Growth Hub</strong> &nbsp;<code>Live B2B System</code><br>
       Productized conversion audit micro-sites &amp; Headless Chrome PDF pitch decks for Prague street food.<br>
       <sub><code>HTML5 / SCSS</code> <code>Headless PDF</code> <code>B2B Audits</code> • <a href="https://horeca.miuhub.pro/">horeca.miuhub.pro</a></sub>
@@ -71,13 +71,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/07_kebab-kompas.jpg" width="100%" alt="Kebab KOMPAS Ostrava" /><br><br>
+      <a href="https://www.facebook.com/miu.bizdev"><img src="./images/projects/07_kebab-kompas.jpg" width="100%" alt="Kebab KOMPAS Ostrava" /></a><br><br>
       <strong>07. Kebab KOMPAS Ostrava</strong> &nbsp;<code>Brand &amp; Growth Case</code><br>
       Full street-food rebranding, storefront lightboxes, menu systems &amp; social launch across 3 Ostrava districts.<br>
-      <sub><code>Brand Identity</code> <code>Print Pre-Press</code> <code>WordPress</code> <code>Meta Ads</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Brand Identity</code> <code>Print Pre-Press</code> <code>WordPress</code> <code>Meta Ads</code> • <a href="https://www.facebook.com/miu.bizdev">facebook.com/miu.bizdev</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/08_msk-regional-concept.jpg" width="100%" alt="MSK Regional Transformation" /><br><br>
+      <a href="https://miu-cz.github.io/MSID/"><img src="./images/projects/08_msk-regional-concept.jpg" width="100%" alt="MSK Regional Transformation" /></a><br><br>
       <strong>08. MSK Regional Transformation</strong> &nbsp;<code>Competition Concept &amp; Interactive Web Prototype</code><br>
       Independent competition pitch turning regional economic transformation data into a live Chart.js web hub.<br>
       <sub><code>Chart.js</code> <code>Tailwind</code> <code>AI Motion</code> • <a href="https://miu-cz.github.io/MSID/">miu-cz.github.io/MSID</a></sub>
@@ -85,30 +85,30 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/09_wildboard-academy.jpg" width="100%" alt="WILDBOARD ACADEMY" /><br><br>
+      <a href="https://www.facebook.com/miu.bizdev"><img src="./images/projects/09_wildboard-academy.jpg" width="100%" alt="WILDBOARD ACADEMY" /></a><br><br>
       <strong>09. WILDBOARD ACADEMY</strong> &nbsp;<code>Brand Launch Concept</code><br>
       Zero-to-festival launch kit for an action-sport academy: vector logo, 3D booth, A5 flyer &amp; QR lead flow.<br>
-      <sub><code>Vector Logo</code> <code>Event Booth</code> <code>UI Design</code> <code>QR/vCard</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Vector Logo</code> <code>Event Booth</code> <code>UI Design</code> <code>QR/vCard</code> • <a href="https://www.facebook.com/miu.bizdev">facebook.com/miu.bizdev</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/10_dobratochka-strategy.jpg" width="100%" alt="DobraTochka Strategy" /><br><br>
+      <a href="https://www.facebook.com/miu.bizdev"><img src="./images/projects/10_dobratochka-strategy.jpg" width="100%" alt="DobraTochka Strategy" /></a><br><br>
       <strong>10. DobraTochka Strategy</strong> &nbsp;<code>E-Commerce BizDev</code><br>
       2019–2025 pet market analytics, buyer avatars, locomotive SKU unit economics &amp; OpenCart XML SEO module.<br>
-      <sub><code>Market Research</code> <code>Unit Economics</code> <code>OpenCart SEO</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Market Research</code> <code>Unit Economics</code> <code>OpenCart SEO</code> • <a href="https://www.facebook.com/miu.bizdev">facebook.com/miu.bizdev</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/projects/11_btl-expo-marketing.jpg" width="100%" alt="BTL & Exhibition Marketing" /><br><br>
+      <a href="https://www.linkedin.com/in/miu-cz"><img src="./images/projects/11_btl-expo-marketing.jpg" width="100%" alt="BTL & Exhibition Marketing" /></a><br><br>
       <strong>11. BTL &amp; Exhibition Marketing</strong> &nbsp;<code>Real-World B2B</code><br>
       Industrial trade-show booths (MinebeaMitsumi, DARS, ETSC, Pulp Mill) paired with QR-to-CRM lead funnels.<br>
-      <sub><code>Exhibition Stands</code> <code>BTL</code> <code>B2B BizDev</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Exhibition Stands</code> <code>BTL</code> <code>B2B BizDev</code> • <a href="https://www.linkedin.com/in/miu-cz">linkedin.com/in/miu-cz</a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/projects/12_opensource-miuhub.jpg" width="100%" alt="Open-Source AI & MIU Hub" /><br><br>
+      <a href="https://github.com/MIU-cz"><img src="./images/projects/12_opensource-miuhub.jpg" width="100%" alt="Open-Source AI & MIU Hub" /></a><br><br>
       <strong>12. Open-Source AI &amp; MIU Hub</strong> &nbsp;<code>OSS &amp; AI-Ready Web</code><br>
       <code>Riona-AI-Agent-Russian</code> (5 forks) + AI-native <code>miuhub.pro</code> (<code>llms.txt</code>, strict CSP, GitHub Actions CI/CD).<br>
-      <sub><code>TypeScript</code> <code>llms.txt</code> <code>CSP</code> • <a href="https://github.com/MIU-cz/Riona-AI-Agent-Russian">Riona-AI-Agent-Russian</a></sub>
+      <sub><code>TypeScript</code> <code>llms.txt</code> <code>CSP</code> • <a href="https://github.com/MIU-cz">github.com/MIU-cz</a></sub>
     </td>
   </tr>
 </table>
