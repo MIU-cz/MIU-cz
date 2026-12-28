@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://miuhub.pro"><img src="https://img.shields.io/badge/miuhub.pro-Main_Hub-F28705?style=for-the-badge&logo=googlechrome&logoColor=white" alt="miuhub.pro"></a>
+  <a href="https://platforma.miuhub.pro/landing/"><img src="https://img.shields.io/badge/platforma.miuhub.pro-Social_Hub-0D9488?style=for-the-badge&logo=laravel&logoColor=white" alt="platforma.miuhub.pro"></a>
   <a href="https://horeca.miuhub.pro"><img src="https://img.shields.io/badge/horeca.miuhub.pro-HoReCa_Hub-038C8C?style=for-the-badge&logo=firefox&logoColor=white" alt="horeca.miuhub.pro"></a>
   <a href="https://www.linkedin.com/in/miu-cz/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fmiu--cz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/miu.bizdev"><img src="https://img.shields.io/badge/Facebook-MIU_BizDev-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
@@ -19,17 +20,25 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://platforma.miuhub.pro/landing/"><img src="./images/projects/13_platforma-social-hub.jpg" width="100%" alt="Platforma — MIU Social Hub" /></a><br><br>
+      <strong>★ Platforma — MIU Social Hub</strong> &nbsp;<code>MarTech SaaS Platform</code> &nbsp;<code>Case 13</code><br>
+      Self-hosted multi-portfolio social analytics, auto-posting &amp; AI MCP hub replacing Metricool, Buffer &amp; ManyChat across IG, FB, TikTok, LinkedIn &amp; Threads — featuring step-wise Meta Graph Batch API sync, Cloudflare Worker Cron, CSV export &amp; a local MCP server for AI agents.<br>
+      <sub><code>Laravel 13 / PHP 8.5</code> <code>React 19</code> <code>TypeScript</code> <code>MariaDB</code> <code>Meta Graph API</code> <code>MCP Server</code> • <a href="https://platforma.miuhub.pro/landing/">platforma.miuhub.pro</a></sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="./images/projects/01_profik-task.jpg" width="100%" alt="PROFIK-TASK" /><br><br>
       <strong>01. PROFIK-TASK</strong> &nbsp;<code>ConTech SaaS MVP</code><br>
       Construction site &amp; critical-path control system built for Czech ČSN &amp; ČKAIT inspection workflows.<br>
-      <sub><code>Laravel 13</code> <code>React 18</code> <code>TypeScript</code> <code>MySQL 8</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Laravel 13</code> <code>React 18</code> <code>TypeScript</code> <code>MySQL 8</code> • <a href="https://mampodpalcem.miuhub.pro/landing/">mampodpalcem.miuhub.pro</a></sub>
     </td>
     <td width="50%" valign="top">
       <img src="./images/projects/02_profik-tools.jpg" width="100%" alt="PROFIK-TOOLS" /><br><br>
       <strong>02. PROFIK-TOOLS</strong> &nbsp;<code>MarTech LeadGen MVP</code><br>
       Garage Brutalism lead generation, 5-step intake wizard &amp; AI telemetry CRM for Czech tradespeople.<br>
-      <sub><code>Laravel 11</code> <code>Livewire 3</code> <code>Tailwind</code> <code>AI Logs</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Laravel 11</code> <code>Livewire 3</code> <code>Tailwind</code> <code>AI Logs</code> • <a href="https://profik-tools.miuhub.pro/">profik-tools.miuhub.pro</a></sub>
     </td>
   </tr>
   <tr>
@@ -37,13 +46,13 @@
       <img src="./images/projects/03_vagonka-erp.jpg" width="100%" alt="Vagonka ERP" /><br><br>
       <strong>03. Vagonka ERP</strong> &nbsp;<code>Industrial ERP MVP</code><br>
       Browser-native shop-floor labor tracking &amp; shift-handover audit stopping hidden rework and payroll leakage.<br>
-      <sub><code>Laravel</code> <code>Livewire</code> <code>Blade UI</code> <code>MySQL</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>Laravel</code> <code>Livewire</code> <code>Blade UI</code> <code>MySQL</code> • <a href="https://vagonka.miuhub.pro/">vagonka.miuhub.pro</a></sub>
     </td>
     <td width="50%" valign="top">
       <img src="./images/projects/04_vagonka-survivor.jpg" width="100%" alt="VAGONKA Survivor" /><br><br>
       <strong>04. VAGONKA Survivor</strong> &nbsp;<code>Gamified B2B Web App</code><br>
       Playable industrial arcade survival game with custom railcar sprites and cinematic AI promo hook.<br>
-      <sub><code>React 18</code> <code>Vite</code> <code>Tailwind</code> <code>AI Video</code> • <a href="https://miuhub.pro">miuhub.pro</a></sub>
+      <sub><code>React 18</code> <code>Vite</code> <code>Tailwind</code> <code>AI Video</code> • <a href="https://vagonka-game-psi.vercel.app/">vagonka-game-psi.vercel.app</a></sub>
     </td>
   </tr>
   <tr>
@@ -116,6 +125,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![SASS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
 **AI, Video & Automation:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
